@@ -3,6 +3,7 @@
 
 .vscode/
 
-.cargo/
+.cargo/*
+!.cargo/config.toml
 target/
 authors.json
