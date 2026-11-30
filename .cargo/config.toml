@@ -1,0 +1,4 @@
+[env]
+# librocksdb-sys 0.11 (RocksDB 8.1.1) relies on <cstdint> being included transitively,
+# which GCC 13+ no longer does.
+CXXFLAGS = "-include cstdint"
