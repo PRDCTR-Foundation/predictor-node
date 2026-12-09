@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.2](https://github.com/PRDCTR-Foundation/predictor-node/compare/v1.4.1...v1.4.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* Authors generation script ([#129](https://github.com/PRDCTR-Foundation/predictor-node/issues/129)) ([1a4a552](https://github.com/PRDCTR-Foundation/predictor-node/commit/1a4a5520b8256014d30a0be61399616a9ffc79ec))
+
 ## [1.4.1](https://github.com/PRDCTR-Foundation/predictor-node/compare/v1.4.0...v1.4.1) (2026-10-27)
 
 
